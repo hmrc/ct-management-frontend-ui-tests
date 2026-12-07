@@ -24,7 +24,7 @@ object WhatIsYourClientReference extends BasePage {
   override def pageUrl: String =
     "http://localhost:11201/ct-management/view-clients/client-name/manage-your-client-reference/add-or-change-client-reference"
 
-  override def pageTitle: String = "Manage your client reference - View Corporation Tax - GOV.UK"
+  override def pageTitle: String = "What is your client reference? - View Corporation Tax - GOV.UK"
 
   def enterClientReference(ref: String): Unit =
     input(By.id("value"), "ref")

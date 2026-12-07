@@ -23,6 +23,6 @@ object ConfirmClientReference extends BasePage {
   override def pageUrl: String =
     "/view-clients/client-name/manage-your-client-reference/confirm-client-reference"
 
-  override def pageTitle: String = "Manage your client reference - View Corporation Tax - GOV.UK"
+  override def pageTitle: String = "Confirm client reference - View Corporation Tax - GOV.UK"
 
 }

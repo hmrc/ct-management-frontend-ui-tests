@@ -47,7 +47,7 @@ class ClientSpec
       AuthWizard.loginAgent(
         HASDIRECT,
         Organisation,
-        returnId = Some("ct-management")
+        returnId = Some("ct-accounting")
       )
       // When("the user navigates to the View Clients page")
       // The user searches for clients
