@@ -47,16 +47,24 @@ class ClientSpec
       AuthWizard.loginAgent(
         HASDIRECT,
         Organisation,
-        returnId = Some("ct-accounting")
+        returnId = Some("ct-management")
       )
       // When("the user navigates to the View Clients page")
       // The user searches for clients
       // User clicks on search to get search results
       // User clicks on edit link
-      // User edits Client reference
+      Then("User navigated to What is your client reference page")
+      WhatIsYourClientReference.navigateToPage(WhatIsYourClientReference.pageUrl)
+      WhatIsYourClientReference.verifyPageTitle(WhatIsYourClientReference.pageTitle)
+      WhatIsYourClientReference.enterClientReference("Ct-160-xyz")
+      WhatIsYourClientReference.saveAndContinue()
+
+      And("The user is navigated to confirm client reference page")
+      ConfirmClientReference.verifyPageTitle(ConfirmClientReference.pageTitle)
+      ConfirmClientReference.saveAndContinue()
       Then("User navigated to client reference updated screen")
-      ClientReferenceUpdated.navigateToPage(ClientReferenceUpdated.pageUrl)
       ClientReferenceUpdated.verifyPageTitle(ClientReferenceUpdated.pageTitle)
+
       // User navigates to client reference deletion confirmation screen for a client
       Then("User navigated to client reference deleted confirmation screen page")
       ClientReferenceDeletedConfirmation.navigateToPage(ClientReferenceDeletedConfirmation.pageUrl)
