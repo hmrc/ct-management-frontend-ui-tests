@@ -46,8 +46,7 @@ class ClientSpec
       Given("the user logs in through the Authority Wizard page as agent")
       AuthWizard.loginAgent(
         HASDIRECT,
-        Organisation,
-        returnId = Some("ct-accounting")
+        Organisation
       )
       // When("the user navigates to the View Clients page")
       // The user searches for clients

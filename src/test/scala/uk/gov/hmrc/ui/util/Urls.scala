@@ -19,7 +19,7 @@ package uk.gov.hmrc.ui.util
 //Urls to be updated with ct-core urls
 object Urls extends Enumeration {
   val LOCAL   =
-    "http://localhost:9949/auth-login-stub/gg-sign-in?continue=http://localhost:10910/stamp-duty-land-tax-filing"
+    "http://localhost:9949/auth-login-stub/gg-sign-in?continue=http://localhost:11201/ct-management"
   val QA      = "https://www.qa.tax.service.gov.uk"
   val DEV     = "https://www.development.tax.service.gov.uk"
   val STAGING = "https://www.staging.tax.service.gov.uk"
