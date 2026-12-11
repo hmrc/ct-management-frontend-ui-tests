@@ -22,10 +22,11 @@ import org.scalatest.{BeforeAndAfterAll, BeforeAndAfterEach, GivenWhenThen}
 import uk.gov.hmrc.selenium.webdriver.{Browser, ScreenshotOnFailure}
 import uk.gov.hmrc.ui.*
 import uk.gov.hmrc.ui.pages.*
+import uk.gov.hmrc.ui.pages.HomeScreen
 import uk.gov.hmrc.ui.pages.client.*
 import uk.gov.hmrc.ui.tags.*
 import uk.gov.hmrc.ui.util.Users.LoginTypes.HASDIRECT
-import uk.gov.hmrc.ui.util.Users.UserTypes.Organisation
+import uk.gov.hmrc.ui.util.Users.UserTypes.Agent_Trust
 
 class ClientSpec
     extends AnyFeatureSpec
@@ -46,9 +47,12 @@ class ClientSpec
       Given("the user logs in through the Authority Wizard page as agent")
       AuthWizard.loginAgent(
         HASDIRECT,
-        Organisation,
-        returnId = Some("ct-accounting")
+        Agent_Trust
       )
+      When("the user clicks on view clients from home page")
+      HomeScreen.clickLinkByHref(HomeScreen.viewClients)
+      HomeScreen.clickLinkByHref(HomeScreen.clickClient)
+
       // When("the user navigates to the View Clients page")
       // The user searches for clients
       // User clicks on search to get search results
